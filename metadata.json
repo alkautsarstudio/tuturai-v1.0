@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Tutur AI - Generator Voice Over Profesional",
+  "description": "Platform AI untuk membuat suara narasi berkualitas tinggi dengan pilihan suara, intonasi, dan gaya yang lengkap.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
